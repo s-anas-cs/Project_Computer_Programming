@@ -1,0 +1,15 @@
+C:\Users\alimu\Desktop\cp proj\cp proj\cp proj\bin\Debug\net10.0\cp proj.exe
+C:\Users\alimu\Desktop\cp proj\cp proj\cp proj\bin\Debug\net10.0\cp proj.deps.json
+C:\Users\alimu\Desktop\cp proj\cp proj\cp proj\bin\Debug\net10.0\cp proj.runtimeconfig.json
+C:\Users\alimu\Desktop\cp proj\cp proj\cp proj\bin\Debug\net10.0\cp proj.dll
+C:\Users\alimu\Desktop\cp proj\cp proj\cp proj\bin\Debug\net10.0\cp proj.pdb
+C:\Users\alimu\Desktop\cp proj\cp proj\cp proj\obj\Debug\net10.0\cp proj.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alimu\Desktop\cp proj\cp proj\cp proj\obj\Debug\net10.0\cp proj.AssemblyInfoInputs.cache
+C:\Users\alimu\Desktop\cp proj\cp proj\cp proj\obj\Debug\net10.0\cp proj.AssemblyInfo.cs
+C:\Users\alimu\Desktop\cp proj\cp proj\cp proj\obj\Debug\net10.0\cp proj.csproj.CoreCompileInputs.cache
+C:\Users\alimu\Desktop\cp proj\cp proj\cp proj\obj\Debug\net10.0\cp proj.dll
+C:\Users\alimu\Desktop\cp proj\cp proj\cp proj\obj\Debug\net10.0\refint\cp proj.dll
+C:\Users\alimu\Desktop\cp proj\cp proj\cp proj\obj\Debug\net10.0\cp proj.pdb
+C:\Users\alimu\Desktop\cp proj\cp proj\cp proj\obj\Debug\net10.0\cp proj.genruntimeconfig.cache
+C:\Users\alimu\Desktop\cp proj\cp proj\cp proj\obj\Debug\net10.0\ref\cp proj.dll
+C:\Users\alimu\Desktop\cp proj\cp proj\cp proj\obj\Debug\net10.0\cp proj.csproj.Up2Date
