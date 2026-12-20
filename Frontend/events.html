@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Events - EVENTRA</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/config.js"></script>
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <span class="eyebrow">Discover</span>
+        <h1>All events</h1>
+        <p class="muted">Search and filter events across Pakistan. Every result comes live from the EVENTRA backend.</p>
+      </div>
+    </section>
+    <div class="container events-layout">
+      <aside class="filters" aria-label="Filters">
+        <h3>Filters</h3>
+        <div class="field"><label for="fSearch">Search by event name</label><input id="fSearch" type="search" placeholder="e.g. PSL, concert"></div>
+        <div class="field"><label for="fCity">City</label><select id="fCity"><option value="">All cities</option></select></div>
+        <div class="field"><label for="fCategory">Category</label><select id="fCategory"><option value="">All categories</option></select></div>
+        <div class="field"><label for="fDate">Date</label><input id="fDate" type="date"></div>
+        <div class="field"><label for="fPrice">Starting price up to: <strong id="fPriceLabel" class="orange">Any</strong></label><input id="fPrice" type="range" min="500" max="25000" step="500" value="25000"></div>
+        <div class="field"><label for="fSort">Sort by</label>
+          <select id="fSort"><option value="date-asc">Date: soonest first</option><option value="date-desc">Date: latest first</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option></select>
+        </div>
+        <label class="check" style="margin-bottom:1rem"><input id="fPast" type="checkbox"> Include completed events</label>
+        <button class="btn ghost block" id="fReset" type="button">Reset filters</button>
+      </aside>
+      <section>
+        <div class="results-bar"><strong id="resultCount">Loading...</strong><span class="muted">Click an event to explore its venue in 3D</span></div>
+        <div class="grid cols-3" id="eventsGrid"></div>
+      </section>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script type="module" src="js/events.js"></script>
+</body>
+</html>

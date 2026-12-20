@@ -1,0 +1,2237 @@
+[
+  {
+    "id": "V01",
+    "code": "NBCA",
+    "name": "National Bank Cricket Arena",
+    "type": "cricket",
+    "city": "Karachi",
+    "address": "National Stadium Road, Karachi",
+    "latitude": 24.8923,
+    "longitude": 67.0822,
+    "description": "Iconic Karachi international cricket ground with a double-tier bowl, pavilion VIP enclosure and floodlit evening matches.",
+    "seatStyle": "stadium",
+    "categories": [
+      "VIP",
+      "Premium",
+      "General"
+    ],
+    "layout": {
+      "kind": "ellipse",
+      "ratio": 0.92,
+      "fieldRadius": 48,
+      "tiers": [
+        {
+          "innerRadius": 53,
+          "rowDepth": 1.5,
+          "rowRise": 0.75,
+          "baseY": 0.6
+        },
+        {
+          "innerRadius": 65,
+          "rowDepth": 1.6,
+          "rowRise": 0.95,
+          "baseY": 6.4
+        }
+      ],
+      "sections": [
+        {
+          "code": "V",
+          "name": "Pavilion VIP Enclosure",
+          "category": "VIP",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 76,
+          "angleTo": 104,
+          "rows": 5,
+          "perRow": 12
+        },
+        {
+          "code": "PA",
+          "name": "Premium Enclosure A",
+          "category": "Premium",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 40,
+          "angleTo": 72,
+          "rows": 5,
+          "perRow": 16
+        },
+        {
+          "code": "PB",
+          "name": "Premium Enclosure B",
+          "category": "Premium",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 108,
+          "angleTo": 140,
+          "rows": 5,
+          "perRow": 16
+        },
+        {
+          "code": "L1",
+          "name": "Lower Stand 1",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 144,
+          "angleTo": 200,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "L2",
+          "name": "Lower Stand 2",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 204,
+          "angleTo": 256,
+          "rows": 5,
+          "perRow": 28
+        },
+        {
+          "code": "L3",
+          "name": "Lower Stand 3",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 260,
+          "angleTo": 312,
+          "rows": 5,
+          "perRow": 28
+        },
+        {
+          "code": "L4",
+          "name": "Lower Stand 4",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 316,
+          "angleTo": 396,
+          "rows": 5,
+          "perRow": 34
+        },
+        {
+          "code": "U1",
+          "name": "Upper Stand 1",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 2,
+          "angleTo": 58,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "U2",
+          "name": "Upper Premium Pavilion",
+          "category": "Premium",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 62,
+          "angleTo": 118,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "U3",
+          "name": "Upper Stand 3",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 122,
+          "angleTo": 178,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "U4",
+          "name": "Upper Stand 4",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 182,
+          "angleTo": 238,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "U5",
+          "name": "Upper Stand 5",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 242,
+          "angleTo": 298,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "U6",
+          "name": "Upper Stand 6",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 302,
+          "angleTo": 358,
+          "rows": 5,
+          "perRow": 30
+        }
+      ]
+    }
+  },
+  {
+    "id": "V02",
+    "code": "GADD",
+    "name": "Gaddafi Stadium",
+    "type": "cricket",
+    "city": "Lahore",
+    "address": "Ferozepur Road, Gulberg, Lahore",
+    "latitude": 31.5133,
+    "longitude": 74.3335,
+    "description": "Lahore's historic international cricket stadium with a large two-tier bowl and covered premium enclosures.",
+    "seatStyle": "stadium",
+    "categories": [
+      "VIP",
+      "Premium",
+      "General"
+    ],
+    "layout": {
+      "kind": "ellipse",
+      "ratio": 0.92,
+      "fieldRadius": 48,
+      "tiers": [
+        {
+          "innerRadius": 53,
+          "rowDepth": 1.5,
+          "rowRise": 0.75,
+          "baseY": 0.6
+        },
+        {
+          "innerRadius": 65,
+          "rowDepth": 1.6,
+          "rowRise": 0.95,
+          "baseY": 6.4
+        }
+      ],
+      "sections": [
+        {
+          "code": "V",
+          "name": "Pavilion VIP Enclosure",
+          "category": "VIP",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 76,
+          "angleTo": 104,
+          "rows": 5,
+          "perRow": 12
+        },
+        {
+          "code": "PA",
+          "name": "Premium Enclosure A",
+          "category": "Premium",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 40,
+          "angleTo": 72,
+          "rows": 5,
+          "perRow": 16
+        },
+        {
+          "code": "PB",
+          "name": "Premium Enclosure B",
+          "category": "Premium",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 108,
+          "angleTo": 140,
+          "rows": 5,
+          "perRow": 16
+        },
+        {
+          "code": "L1",
+          "name": "Lower Stand 1",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 144,
+          "angleTo": 200,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "L2",
+          "name": "Lower Stand 2",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 204,
+          "angleTo": 256,
+          "rows": 5,
+          "perRow": 28
+        },
+        {
+          "code": "L3",
+          "name": "Lower Stand 3",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 260,
+          "angleTo": 312,
+          "rows": 5,
+          "perRow": 28
+        },
+        {
+          "code": "L4",
+          "name": "Lower Stand 4",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 316,
+          "angleTo": 396,
+          "rows": 5,
+          "perRow": 34
+        },
+        {
+          "code": "U1",
+          "name": "Upper Stand 1",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 2,
+          "angleTo": 58,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "U2",
+          "name": "Upper Premium Pavilion",
+          "category": "Premium",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 62,
+          "angleTo": 118,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "U3",
+          "name": "Upper Stand 3",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 122,
+          "angleTo": 178,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "U4",
+          "name": "Upper Stand 4",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 182,
+          "angleTo": 238,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "U5",
+          "name": "Upper Stand 5",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 242,
+          "angleTo": 298,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "U6",
+          "name": "Upper Stand 6",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 302,
+          "angleTo": 358,
+          "rows": 5,
+          "perRow": 30
+        }
+      ]
+    }
+  },
+  {
+    "id": "V03",
+    "code": "RWPC",
+    "name": "Rawalpindi Cricket Stadium",
+    "type": "cricket",
+    "city": "Rawalpindi",
+    "address": "Murree Road, Rawalpindi",
+    "latitude": 33.6404,
+    "longitude": 73.0687,
+    "description": "A popular international ground near the twin cities with lively general stands.",
+    "seatStyle": "stadium",
+    "categories": [
+      "VIP",
+      "Premium",
+      "General"
+    ],
+    "layout": {
+      "kind": "ellipse",
+      "ratio": 0.92,
+      "fieldRadius": 48,
+      "tiers": [
+        {
+          "innerRadius": 53,
+          "rowDepth": 1.5,
+          "rowRise": 0.75,
+          "baseY": 0.6
+        },
+        {
+          "innerRadius": 65,
+          "rowDepth": 1.6,
+          "rowRise": 0.95,
+          "baseY": 6.4
+        }
+      ],
+      "sections": [
+        {
+          "code": "V",
+          "name": "Pavilion VIP Enclosure",
+          "category": "VIP",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 76,
+          "angleTo": 104,
+          "rows": 5,
+          "perRow": 12
+        },
+        {
+          "code": "PA",
+          "name": "Premium Enclosure A",
+          "category": "Premium",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 40,
+          "angleTo": 72,
+          "rows": 5,
+          "perRow": 16
+        },
+        {
+          "code": "PB",
+          "name": "Premium Enclosure B",
+          "category": "Premium",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 108,
+          "angleTo": 140,
+          "rows": 5,
+          "perRow": 16
+        },
+        {
+          "code": "L1",
+          "name": "Lower Stand 1",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 144,
+          "angleTo": 200,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "L2",
+          "name": "Lower Stand 2",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 204,
+          "angleTo": 256,
+          "rows": 5,
+          "perRow": 28
+        },
+        {
+          "code": "L3",
+          "name": "Lower Stand 3",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 260,
+          "angleTo": 312,
+          "rows": 5,
+          "perRow": 28
+        },
+        {
+          "code": "L4",
+          "name": "Lower Stand 4",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 316,
+          "angleTo": 396,
+          "rows": 5,
+          "perRow": 34
+        },
+        {
+          "code": "U1",
+          "name": "Upper Stand 1",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 2,
+          "angleTo": 58,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "U2",
+          "name": "Upper Premium Pavilion",
+          "category": "Premium",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 62,
+          "angleTo": 118,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "U3",
+          "name": "Upper Stand 3",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 122,
+          "angleTo": 178,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "U4",
+          "name": "Upper Stand 4",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 182,
+          "angleTo": 238,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "U5",
+          "name": "Upper Stand 5",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 242,
+          "angleTo": 298,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "U6",
+          "name": "Upper Stand 6",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 302,
+          "angleTo": 358,
+          "rows": 5,
+          "perRow": 30
+        }
+      ]
+    }
+  },
+  {
+    "id": "V04",
+    "code": "MULC",
+    "name": "Multan Cricket Stadium",
+    "type": "cricket",
+    "city": "Multan",
+    "address": "Vehari Road, Multan",
+    "latitude": 30.1766,
+    "longitude": 71.4906,
+    "description": "A modern cricket ground in southern Punjab with a strong crowd atmosphere.",
+    "seatStyle": "stadium",
+    "categories": [
+      "VIP",
+      "Premium",
+      "General"
+    ],
+    "layout": {
+      "kind": "ellipse",
+      "ratio": 0.92,
+      "fieldRadius": 48,
+      "tiers": [
+        {
+          "innerRadius": 53,
+          "rowDepth": 1.5,
+          "rowRise": 0.75,
+          "baseY": 0.6
+        },
+        {
+          "innerRadius": 65,
+          "rowDepth": 1.6,
+          "rowRise": 0.95,
+          "baseY": 6.4
+        }
+      ],
+      "sections": [
+        {
+          "code": "V",
+          "name": "Pavilion VIP Enclosure",
+          "category": "VIP",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 76,
+          "angleTo": 104,
+          "rows": 5,
+          "perRow": 12
+        },
+        {
+          "code": "PA",
+          "name": "Premium Enclosure A",
+          "category": "Premium",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 40,
+          "angleTo": 72,
+          "rows": 5,
+          "perRow": 16
+        },
+        {
+          "code": "PB",
+          "name": "Premium Enclosure B",
+          "category": "Premium",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 108,
+          "angleTo": 140,
+          "rows": 5,
+          "perRow": 16
+        },
+        {
+          "code": "L1",
+          "name": "Lower Stand 1",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 144,
+          "angleTo": 200,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "L2",
+          "name": "Lower Stand 2",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 204,
+          "angleTo": 256,
+          "rows": 5,
+          "perRow": 28
+        },
+        {
+          "code": "L3",
+          "name": "Lower Stand 3",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 260,
+          "angleTo": 312,
+          "rows": 5,
+          "perRow": 28
+        },
+        {
+          "code": "L4",
+          "name": "Lower Stand 4",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 316,
+          "angleTo": 396,
+          "rows": 5,
+          "perRow": 34
+        },
+        {
+          "code": "U1",
+          "name": "Upper Stand 1",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 2,
+          "angleTo": 58,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "U2",
+          "name": "Upper Premium Pavilion",
+          "category": "Premium",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 62,
+          "angleTo": 118,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "U3",
+          "name": "Upper Stand 3",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 122,
+          "angleTo": 178,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "U4",
+          "name": "Upper Stand 4",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 182,
+          "angleTo": 238,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "U5",
+          "name": "Upper Stand 5",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 242,
+          "angleTo": 298,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "U6",
+          "name": "Upper Stand 6",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 302,
+          "angleTo": 358,
+          "rows": 5,
+          "perRow": 30
+        }
+      ]
+    }
+  },
+  {
+    "id": "V05",
+    "code": "IQBF",
+    "name": "Iqbal Stadium",
+    "type": "cricket",
+    "city": "Faisalabad",
+    "address": "Stadium Road, Faisalabad",
+    "latitude": 31.4262,
+    "longitude": 73.0912,
+    "description": "A traditional Faisalabad stadium famous for passionate local crowds.",
+    "seatStyle": "stadium",
+    "categories": [
+      "VIP",
+      "Premium",
+      "General"
+    ],
+    "layout": {
+      "kind": "ellipse",
+      "ratio": 0.92,
+      "fieldRadius": 48,
+      "tiers": [
+        {
+          "innerRadius": 53,
+          "rowDepth": 1.5,
+          "rowRise": 0.75,
+          "baseY": 0.6
+        },
+        {
+          "innerRadius": 65,
+          "rowDepth": 1.6,
+          "rowRise": 0.95,
+          "baseY": 6.4
+        }
+      ],
+      "sections": [
+        {
+          "code": "V",
+          "name": "Pavilion VIP Enclosure",
+          "category": "VIP",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 76,
+          "angleTo": 104,
+          "rows": 5,
+          "perRow": 12
+        },
+        {
+          "code": "PA",
+          "name": "Premium Enclosure A",
+          "category": "Premium",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 40,
+          "angleTo": 72,
+          "rows": 5,
+          "perRow": 16
+        },
+        {
+          "code": "PB",
+          "name": "Premium Enclosure B",
+          "category": "Premium",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 108,
+          "angleTo": 140,
+          "rows": 5,
+          "perRow": 16
+        },
+        {
+          "code": "L1",
+          "name": "Lower Stand 1",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 144,
+          "angleTo": 200,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "L2",
+          "name": "Lower Stand 2",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 204,
+          "angleTo": 256,
+          "rows": 5,
+          "perRow": 28
+        },
+        {
+          "code": "L3",
+          "name": "Lower Stand 3",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 260,
+          "angleTo": 312,
+          "rows": 5,
+          "perRow": 28
+        },
+        {
+          "code": "L4",
+          "name": "Lower Stand 4",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 316,
+          "angleTo": 396,
+          "rows": 5,
+          "perRow": 34
+        },
+        {
+          "code": "U1",
+          "name": "Upper Stand 1",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 2,
+          "angleTo": 58,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "U2",
+          "name": "Upper Premium Pavilion",
+          "category": "Premium",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 62,
+          "angleTo": 118,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "U3",
+          "name": "Upper Stand 3",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 122,
+          "angleTo": 178,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "U4",
+          "name": "Upper Stand 4",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 182,
+          "angleTo": 238,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "U5",
+          "name": "Upper Stand 5",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 242,
+          "angleTo": 298,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "U6",
+          "name": "Upper Stand 6",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 302,
+          "angleTo": 358,
+          "rows": 5,
+          "perRow": 30
+        }
+      ]
+    }
+  },
+  {
+    "id": "V06",
+    "code": "JSSI",
+    "name": "Jinnah Sports Stadium",
+    "type": "football",
+    "city": "Islamabad",
+    "address": "Sector G-5, Islamabad",
+    "latitude": 33.714,
+    "longitude": 73.061,
+    "description": "The capital's multi-sport stadium used for football, athletics and national events.",
+    "seatStyle": "stadium",
+    "categories": [
+      "VIP",
+      "Premium",
+      "General"
+    ],
+    "layout": {
+      "kind": "ellipse",
+      "ratio": 0.76,
+      "fieldRadius": 72,
+      "tiers": [
+        {
+          "innerRadius": 76,
+          "rowDepth": 1.4,
+          "rowRise": 0.8,
+          "baseY": 0.5
+        },
+        {
+          "innerRadius": 88,
+          "rowDepth": 1.5,
+          "rowRise": 1,
+          "baseY": 7
+        }
+      ],
+      "sections": [
+        {
+          "code": "VB",
+          "name": "VIP Box Stand",
+          "category": "VIP",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 74,
+          "angleTo": 106,
+          "rows": 3,
+          "perRow": 14
+        },
+        {
+          "code": "PW",
+          "name": "Premium West",
+          "category": "Premium",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 24,
+          "angleTo": 70,
+          "rows": 5,
+          "perRow": 18
+        },
+        {
+          "code": "PE",
+          "name": "Premium East",
+          "category": "Premium",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 110,
+          "angleTo": 156,
+          "rows": 5,
+          "perRow": 18
+        },
+        {
+          "code": "G1",
+          "name": "Lower Stand North",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 164,
+          "angleTo": 230,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "G2",
+          "name": "Lower Stand Corner",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 234,
+          "angleTo": 296,
+          "rows": 5,
+          "perRow": 28
+        },
+        {
+          "code": "G3",
+          "name": "Lower Stand South",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 300,
+          "angleTo": 380,
+          "rows": 5,
+          "perRow": 32
+        },
+        {
+          "code": "T1",
+          "name": "Upper Stand 1",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 2,
+          "angleTo": 43,
+          "rows": 5,
+          "perRow": 22
+        },
+        {
+          "code": "T2",
+          "name": "Upper Stand 2",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 47,
+          "angleTo": 88,
+          "rows": 5,
+          "perRow": 22
+        },
+        {
+          "code": "T3",
+          "name": "Upper Premium Stand",
+          "category": "Premium",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 92,
+          "angleTo": 133,
+          "rows": 5,
+          "perRow": 22
+        },
+        {
+          "code": "T4",
+          "name": "Upper Stand 4",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 137,
+          "angleTo": 178,
+          "rows": 5,
+          "perRow": 22
+        },
+        {
+          "code": "T5",
+          "name": "Upper Stand 5",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 182,
+          "angleTo": 223,
+          "rows": 5,
+          "perRow": 22
+        },
+        {
+          "code": "T6",
+          "name": "Upper Stand 6",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 227,
+          "angleTo": 268,
+          "rows": 5,
+          "perRow": 22
+        },
+        {
+          "code": "T7",
+          "name": "Upper Stand 7",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 272,
+          "angleTo": 313,
+          "rows": 5,
+          "perRow": 22
+        },
+        {
+          "code": "T8",
+          "name": "Upper Stand 8",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 317,
+          "angleTo": 358,
+          "rows": 5,
+          "perRow": 22
+        }
+      ]
+    }
+  },
+  {
+    "id": "V07",
+    "code": "NIAZ",
+    "name": "Niaz Football Ground",
+    "type": "football",
+    "city": "Hyderabad",
+    "address": "Latifabad, Hyderabad",
+    "latitude": 25.396,
+    "longitude": 68.3578,
+    "description": "Football ground in Hyderabad with covered premium stands.",
+    "seatStyle": "stadium",
+    "categories": [
+      "VIP",
+      "Premium",
+      "General"
+    ],
+    "layout": {
+      "kind": "ellipse",
+      "ratio": 0.76,
+      "fieldRadius": 72,
+      "tiers": [
+        {
+          "innerRadius": 76,
+          "rowDepth": 1.4,
+          "rowRise": 0.8,
+          "baseY": 0.5
+        },
+        {
+          "innerRadius": 88,
+          "rowDepth": 1.5,
+          "rowRise": 1,
+          "baseY": 7
+        }
+      ],
+      "sections": [
+        {
+          "code": "VB",
+          "name": "VIP Box Stand",
+          "category": "VIP",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 74,
+          "angleTo": 106,
+          "rows": 3,
+          "perRow": 14
+        },
+        {
+          "code": "PW",
+          "name": "Premium West",
+          "category": "Premium",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 24,
+          "angleTo": 70,
+          "rows": 5,
+          "perRow": 18
+        },
+        {
+          "code": "PE",
+          "name": "Premium East",
+          "category": "Premium",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 110,
+          "angleTo": 156,
+          "rows": 5,
+          "perRow": 18
+        },
+        {
+          "code": "G1",
+          "name": "Lower Stand North",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 164,
+          "angleTo": 230,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "G2",
+          "name": "Lower Stand Corner",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 234,
+          "angleTo": 296,
+          "rows": 5,
+          "perRow": 28
+        },
+        {
+          "code": "G3",
+          "name": "Lower Stand South",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 300,
+          "angleTo": 380,
+          "rows": 5,
+          "perRow": 32
+        },
+        {
+          "code": "T1",
+          "name": "Upper Stand 1",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 2,
+          "angleTo": 43,
+          "rows": 5,
+          "perRow": 22
+        },
+        {
+          "code": "T2",
+          "name": "Upper Stand 2",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 47,
+          "angleTo": 88,
+          "rows": 5,
+          "perRow": 22
+        },
+        {
+          "code": "T3",
+          "name": "Upper Premium Stand",
+          "category": "Premium",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 92,
+          "angleTo": 133,
+          "rows": 5,
+          "perRow": 22
+        },
+        {
+          "code": "T4",
+          "name": "Upper Stand 4",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 137,
+          "angleTo": 178,
+          "rows": 5,
+          "perRow": 22
+        },
+        {
+          "code": "T5",
+          "name": "Upper Stand 5",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 182,
+          "angleTo": 223,
+          "rows": 5,
+          "perRow": 22
+        },
+        {
+          "code": "T6",
+          "name": "Upper Stand 6",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 227,
+          "angleTo": 268,
+          "rows": 5,
+          "perRow": 22
+        },
+        {
+          "code": "T7",
+          "name": "Upper Stand 7",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 272,
+          "angleTo": 313,
+          "rows": 5,
+          "perRow": 22
+        },
+        {
+          "code": "T8",
+          "name": "Upper Stand 8",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 317,
+          "angleTo": 358,
+          "rows": 5,
+          "perRow": 22
+        }
+      ]
+    }
+  },
+  {
+    "id": "V08",
+    "code": "ARBP",
+    "name": "Arbab Niaz Football Arena",
+    "type": "football",
+    "city": "Peshawar",
+    "address": "Ring Road, Peshawar",
+    "latitude": 34.0151,
+    "longitude": 71.5249,
+    "description": "Peshawar's football-loving crowd gathers in this two-tier arena.",
+    "seatStyle": "stadium",
+    "categories": [
+      "VIP",
+      "Premium",
+      "General"
+    ],
+    "layout": {
+      "kind": "ellipse",
+      "ratio": 0.76,
+      "fieldRadius": 72,
+      "tiers": [
+        {
+          "innerRadius": 76,
+          "rowDepth": 1.4,
+          "rowRise": 0.8,
+          "baseY": 0.5
+        },
+        {
+          "innerRadius": 88,
+          "rowDepth": 1.5,
+          "rowRise": 1,
+          "baseY": 7
+        }
+      ],
+      "sections": [
+        {
+          "code": "VB",
+          "name": "VIP Box Stand",
+          "category": "VIP",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 74,
+          "angleTo": 106,
+          "rows": 3,
+          "perRow": 14
+        },
+        {
+          "code": "PW",
+          "name": "Premium West",
+          "category": "Premium",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 24,
+          "angleTo": 70,
+          "rows": 5,
+          "perRow": 18
+        },
+        {
+          "code": "PE",
+          "name": "Premium East",
+          "category": "Premium",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 110,
+          "angleTo": 156,
+          "rows": 5,
+          "perRow": 18
+        },
+        {
+          "code": "G1",
+          "name": "Lower Stand North",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 164,
+          "angleTo": 230,
+          "rows": 5,
+          "perRow": 30
+        },
+        {
+          "code": "G2",
+          "name": "Lower Stand Corner",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 234,
+          "angleTo": 296,
+          "rows": 5,
+          "perRow": 28
+        },
+        {
+          "code": "G3",
+          "name": "Lower Stand South",
+          "category": "General",
+          "shape": "arc",
+          "tier": 0,
+          "angleFrom": 300,
+          "angleTo": 380,
+          "rows": 5,
+          "perRow": 32
+        },
+        {
+          "code": "T1",
+          "name": "Upper Stand 1",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 2,
+          "angleTo": 43,
+          "rows": 5,
+          "perRow": 22
+        },
+        {
+          "code": "T2",
+          "name": "Upper Stand 2",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 47,
+          "angleTo": 88,
+          "rows": 5,
+          "perRow": 22
+        },
+        {
+          "code": "T3",
+          "name": "Upper Premium Stand",
+          "category": "Premium",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 92,
+          "angleTo": 133,
+          "rows": 5,
+          "perRow": 22
+        },
+        {
+          "code": "T4",
+          "name": "Upper Stand 4",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 137,
+          "angleTo": 178,
+          "rows": 5,
+          "perRow": 22
+        },
+        {
+          "code": "T5",
+          "name": "Upper Stand 5",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 182,
+          "angleTo": 223,
+          "rows": 5,
+          "perRow": 22
+        },
+        {
+          "code": "T6",
+          "name": "Upper Stand 6",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 227,
+          "angleTo": 268,
+          "rows": 5,
+          "perRow": 22
+        },
+        {
+          "code": "T7",
+          "name": "Upper Stand 7",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 272,
+          "angleTo": 313,
+          "rows": 5,
+          "perRow": 22
+        },
+        {
+          "code": "T8",
+          "name": "Upper Stand 8",
+          "category": "General",
+          "shape": "arc",
+          "tier": 1,
+          "angleFrom": 317,
+          "angleTo": 358,
+          "rows": 5,
+          "perRow": 22
+        }
+      ]
+    }
+  },
+  {
+    "id": "V09",
+    "code": "CPPM",
+    "name": "Cinepax Packages Mall",
+    "type": "cinema",
+    "city": "Lahore",
+    "address": "Walton Road, Lahore",
+    "latitude": 31.472,
+    "longitude": 74.356,
+    "description": "Luxury cinema hall with curved screen, acoustic panels and recliner seating.",
+    "seatStyle": "recliner",
+    "categories": [
+      "General",
+      "Premium",
+      "VIP"
+    ],
+    "layout": {
+      "kind": "hall",
+      "sections": [
+        {
+          "code": "F",
+          "name": "Front Standard Block",
+          "category": "General",
+          "shape": "grid",
+          "aisleAfter": 5,
+          "aisleGap": 1.6,
+          "curve": 0.012,
+          "rise": 0.35,
+          "facing": 180,
+          "seatSpacing": 1.35,
+          "rowSpacing": 1.7,
+          "x": 0,
+          "y": 0.4,
+          "z": -2,
+          "rows": 3,
+          "perRow": 10
+        },
+        {
+          "code": "M",
+          "name": "Middle Premium Block",
+          "category": "Premium",
+          "shape": "grid",
+          "aisleAfter": 6,
+          "aisleGap": 1.6,
+          "curve": 0.012,
+          "rise": 0.35,
+          "facing": 180,
+          "seatSpacing": 1.35,
+          "rowSpacing": 1.7,
+          "x": 0,
+          "y": 1.4499999999999997,
+          "z": 3.0999999999999996,
+          "rows": 4,
+          "perRow": 12
+        },
+        {
+          "code": "B",
+          "name": "Back VIP Recliners",
+          "category": "VIP",
+          "shape": "grid",
+          "aisleAfter": 4,
+          "aisleGap": 1.6,
+          "curve": 0.012,
+          "rise": 0.35,
+          "facing": 180,
+          "seatSpacing": 1.8,
+          "rowSpacing": 1.7,
+          "x": 0,
+          "y": 2.8499999999999996,
+          "z": 9.9,
+          "rows": 2,
+          "perRow": 8
+        }
+      ]
+    }
+  },
+  {
+    "id": "V10",
+    "code": "CPDM",
+    "name": "Cinepax Dolmen Clifton",
+    "type": "cinema",
+    "city": "Karachi",
+    "address": "Dolmen Mall, Clifton, Karachi",
+    "latitude": 24.8008,
+    "longitude": 67.0305,
+    "description": "Premium cinema auditorium with tiered flooring and VIP recliners.",
+    "seatStyle": "recliner",
+    "categories": [
+      "General",
+      "Premium",
+      "VIP"
+    ],
+    "layout": {
+      "kind": "hall",
+      "sections": [
+        {
+          "code": "F",
+          "name": "Front Standard Block",
+          "category": "General",
+          "shape": "grid",
+          "aisleAfter": 5,
+          "aisleGap": 1.6,
+          "curve": 0.012,
+          "rise": 0.35,
+          "facing": 180,
+          "seatSpacing": 1.35,
+          "rowSpacing": 1.7,
+          "x": 0,
+          "y": 0.4,
+          "z": -2,
+          "rows": 3,
+          "perRow": 10
+        },
+        {
+          "code": "M",
+          "name": "Middle Premium Block",
+          "category": "Premium",
+          "shape": "grid",
+          "aisleAfter": 6,
+          "aisleGap": 1.6,
+          "curve": 0.012,
+          "rise": 0.35,
+          "facing": 180,
+          "seatSpacing": 1.35,
+          "rowSpacing": 1.7,
+          "x": 0,
+          "y": 1.4499999999999997,
+          "z": 3.0999999999999996,
+          "rows": 4,
+          "perRow": 12
+        },
+        {
+          "code": "B",
+          "name": "Back VIP Recliners",
+          "category": "VIP",
+          "shape": "grid",
+          "aisleAfter": 4,
+          "aisleGap": 1.6,
+          "curve": 0.012,
+          "rise": 0.35,
+          "facing": 180,
+          "seatSpacing": 1.8,
+          "rowSpacing": 1.7,
+          "x": 0,
+          "y": 2.8499999999999996,
+          "z": 9.9,
+          "rows": 2,
+          "perRow": 8
+        }
+      ]
+    }
+  },
+  {
+    "id": "V11",
+    "code": "LEXP",
+    "name": "Lahore Expo Arena",
+    "type": "concert",
+    "city": "Lahore",
+    "address": "Johar Town, Lahore",
+    "latitude": 31.4697,
+    "longitude": 74.3795,
+    "description": "Large indoor concert arena with standing pits, premium tribune and VIP lounges.",
+    "seatStyle": "chair",
+    "categories": [
+      "Standing",
+      "Premium",
+      "VIP"
+    ],
+    "layout": {
+      "kind": "hall",
+      "sections": [
+        {
+          "code": "SL",
+          "name": "Front Pit Left (Standing)",
+          "category": "Standing",
+          "shape": "grid",
+          "aisleAfter": 0,
+          "aisleGap": 0,
+          "curve": 0,
+          "rise": 0,
+          "facing": 180,
+          "x": -8.5,
+          "y": 0,
+          "z": -19.5,
+          "rows": 6,
+          "perRow": 10,
+          "seatSpacing": 1.1,
+          "rowSpacing": 1.2
+        },
+        {
+          "code": "SR",
+          "name": "Front Pit Right (Standing)",
+          "category": "Standing",
+          "shape": "grid",
+          "aisleAfter": 0,
+          "aisleGap": 0,
+          "curve": 0,
+          "rise": 0,
+          "facing": 180,
+          "x": 8.5,
+          "y": 0,
+          "z": -19.5,
+          "rows": 6,
+          "perRow": 10,
+          "seatSpacing": 1.1,
+          "rowSpacing": 1.2
+        },
+        {
+          "code": "SB",
+          "name": "Back Standing Zone",
+          "category": "Standing",
+          "shape": "grid",
+          "aisleAfter": 0,
+          "aisleGap": 0,
+          "curve": 0,
+          "rise": 0,
+          "facing": 180,
+          "x": 0,
+          "y": 0,
+          "z": -11,
+          "rows": 6,
+          "perRow": 28,
+          "seatSpacing": 1.1,
+          "rowSpacing": 1.2
+        },
+        {
+          "code": "PS",
+          "name": "Premium Seating Tribune",
+          "category": "Premium",
+          "shape": "grid",
+          "aisleAfter": 12,
+          "aisleGap": 1.6,
+          "curve": 0.004,
+          "rise": 0.35,
+          "facing": 180,
+          "x": 0,
+          "y": 0.5,
+          "z": 0,
+          "rows": 7,
+          "perRow": 24,
+          "seatSpacing": 1.35,
+          "rowSpacing": 1.5
+        },
+        {
+          "code": "VL",
+          "name": "VIP Lounge Left",
+          "category": "VIP",
+          "shape": "grid",
+          "aisleAfter": 0,
+          "aisleGap": 0,
+          "curve": 0,
+          "rise": 0.4,
+          "facing": 160,
+          "x": -19,
+          "y": 0.8,
+          "z": -17,
+          "rows": 4,
+          "perRow": 6,
+          "seatSpacing": 1.7,
+          "rowSpacing": 1.9
+        },
+        {
+          "code": "VR",
+          "name": "VIP Lounge Right",
+          "category": "VIP",
+          "shape": "grid",
+          "aisleAfter": 0,
+          "aisleGap": 0,
+          "curve": 0,
+          "rise": 0.4,
+          "facing": 200,
+          "x": 19,
+          "y": 0.8,
+          "z": -17,
+          "rows": 4,
+          "perRow": 6,
+          "seatSpacing": 1.7,
+          "rowSpacing": 1.9
+        }
+      ]
+    }
+  },
+  {
+    "id": "V12",
+    "code": "KEXP",
+    "name": "Karachi Expo Concert Hall",
+    "type": "concert",
+    "city": "Karachi",
+    "address": "University Road, Karachi",
+    "latitude": 24.9056,
+    "longitude": 67.0822,
+    "description": "Karachi's biggest indoor live-music hall with a catwalk stage.",
+    "seatStyle": "chair",
+    "categories": [
+      "Standing",
+      "Premium",
+      "VIP"
+    ],
+    "layout": {
+      "kind": "hall",
+      "sections": [
+        {
+          "code": "SL",
+          "name": "Front Pit Left (Standing)",
+          "category": "Standing",
+          "shape": "grid",
+          "aisleAfter": 0,
+          "aisleGap": 0,
+          "curve": 0,
+          "rise": 0,
+          "facing": 180,
+          "x": -8.5,
+          "y": 0,
+          "z": -19.5,
+          "rows": 6,
+          "perRow": 10,
+          "seatSpacing": 1.1,
+          "rowSpacing": 1.2
+        },
+        {
+          "code": "SR",
+          "name": "Front Pit Right (Standing)",
+          "category": "Standing",
+          "shape": "grid",
+          "aisleAfter": 0,
+          "aisleGap": 0,
+          "curve": 0,
+          "rise": 0,
+          "facing": 180,
+          "x": 8.5,
+          "y": 0,
+          "z": -19.5,
+          "rows": 6,
+          "perRow": 10,
+          "seatSpacing": 1.1,
+          "rowSpacing": 1.2
+        },
+        {
+          "code": "SB",
+          "name": "Back Standing Zone",
+          "category": "Standing",
+          "shape": "grid",
+          "aisleAfter": 0,
+          "aisleGap": 0,
+          "curve": 0,
+          "rise": 0,
+          "facing": 180,
+          "x": 0,
+          "y": 0,
+          "z": -11,
+          "rows": 6,
+          "perRow": 28,
+          "seatSpacing": 1.1,
+          "rowSpacing": 1.2
+        },
+        {
+          "code": "PS",
+          "name": "Premium Seating Tribune",
+          "category": "Premium",
+          "shape": "grid",
+          "aisleAfter": 12,
+          "aisleGap": 1.6,
+          "curve": 0.004,
+          "rise": 0.35,
+          "facing": 180,
+          "x": 0,
+          "y": 0.5,
+          "z": 0,
+          "rows": 7,
+          "perRow": 24,
+          "seatSpacing": 1.35,
+          "rowSpacing": 1.5
+        },
+        {
+          "code": "VL",
+          "name": "VIP Lounge Left",
+          "category": "VIP",
+          "shape": "grid",
+          "aisleAfter": 0,
+          "aisleGap": 0,
+          "curve": 0,
+          "rise": 0.4,
+          "facing": 160,
+          "x": -19,
+          "y": 0.8,
+          "z": -17,
+          "rows": 4,
+          "perRow": 6,
+          "seatSpacing": 1.7,
+          "rowSpacing": 1.9
+        },
+        {
+          "code": "VR",
+          "name": "VIP Lounge Right",
+          "category": "VIP",
+          "shape": "grid",
+          "aisleAfter": 0,
+          "aisleGap": 0,
+          "curve": 0,
+          "rise": 0.4,
+          "facing": 200,
+          "x": 19,
+          "y": 0.8,
+          "z": -17,
+          "rows": 4,
+          "perRow": 6,
+          "seatSpacing": 1.7,
+          "rowSpacing": 1.9
+        }
+      ]
+    }
+  },
+  {
+    "id": "V13",
+    "code": "JCCI",
+    "name": "Jinnah Convention Centre",
+    "type": "seminar",
+    "city": "Islamabad",
+    "address": "Constitution Avenue, Islamabad",
+    "latitude": 33.7294,
+    "longitude": 73.0931,
+    "description": "Conference auditorium for summits, seminars and keynote sessions.",
+    "seatStyle": "auditorium",
+    "categories": [
+      "VIP",
+      "Premium",
+      "General"
+    ],
+    "layout": {
+      "kind": "hall",
+      "sections": [
+        {
+          "code": "A",
+          "name": "Front VIP Rows",
+          "category": "VIP",
+          "shape": "grid",
+          "aisleAfter": 7,
+          "aisleGap": 1.8,
+          "curve": 0.003,
+          "rise": 0.32,
+          "facing": 180,
+          "seatSpacing": 1.45,
+          "rowSpacing": 1.5,
+          "x": 0,
+          "y": 0.3,
+          "z": -6,
+          "rows": 2,
+          "perRow": 14
+        },
+        {
+          "code": "B",
+          "name": "Middle Premium Rows",
+          "category": "Premium",
+          "shape": "grid",
+          "aisleAfter": 8,
+          "aisleGap": 1.8,
+          "curve": 0.003,
+          "rise": 0.32,
+          "facing": 180,
+          "seatSpacing": 1.2,
+          "rowSpacing": 1.5,
+          "x": 0,
+          "y": 0.94,
+          "z": -3,
+          "rows": 4,
+          "perRow": 16
+        },
+        {
+          "code": "C",
+          "name": "Back General Rows",
+          "category": "General",
+          "shape": "grid",
+          "aisleAfter": 9,
+          "aisleGap": 1.8,
+          "curve": 0.003,
+          "rise": 0.32,
+          "facing": 180,
+          "seatSpacing": 1.2,
+          "rowSpacing": 1.5,
+          "x": 0,
+          "y": 2.2199999999999998,
+          "z": 3,
+          "rows": 5,
+          "perRow": 18
+        }
+      ]
+    }
+  },
+  {
+    "id": "V14",
+    "code": "FAAC",
+    "name": "Faisalabad Arts Council Auditorium",
+    "type": "seminar",
+    "city": "Faisalabad",
+    "address": "Jail Road, Faisalabad",
+    "latitude": 31.418,
+    "longitude": 73.079,
+    "description": "A tiered auditorium for talks, pitch days and cultural programmes.",
+    "seatStyle": "auditorium",
+    "categories": [
+      "VIP",
+      "Premium",
+      "General"
+    ],
+    "layout": {
+      "kind": "hall",
+      "sections": [
+        {
+          "code": "A",
+          "name": "Front VIP Rows",
+          "category": "VIP",
+          "shape": "grid",
+          "aisleAfter": 7,
+          "aisleGap": 1.8,
+          "curve": 0.003,
+          "rise": 0.32,
+          "facing": 180,
+          "seatSpacing": 1.45,
+          "rowSpacing": 1.5,
+          "x": 0,
+          "y": 0.3,
+          "z": -6,
+          "rows": 2,
+          "perRow": 14
+        },
+        {
+          "code": "B",
+          "name": "Middle Premium Rows",
+          "category": "Premium",
+          "shape": "grid",
+          "aisleAfter": 8,
+          "aisleGap": 1.8,
+          "curve": 0.003,
+          "rise": 0.32,
+          "facing": 180,
+          "seatSpacing": 1.2,
+          "rowSpacing": 1.5,
+          "x": 0,
+          "y": 0.94,
+          "z": -3,
+          "rows": 4,
+          "perRow": 16
+        },
+        {
+          "code": "C",
+          "name": "Back General Rows",
+          "category": "General",
+          "shape": "grid",
+          "aisleAfter": 9,
+          "aisleGap": 1.8,
+          "curve": 0.003,
+          "rise": 0.32,
+          "facing": 180,
+          "seatSpacing": 1.2,
+          "rowSpacing": 1.5,
+          "x": 0,
+          "y": 2.2199999999999998,
+          "z": 3,
+          "rows": 5,
+          "perRow": 18
+        }
+      ]
+    }
+  },
+  {
+    "id": "V15",
+    "code": "RCPL",
+    "name": "Race Course Park Festival Ground",
+    "type": "festival",
+    "city": "Lahore",
+    "address": "Jail Road, Lahore",
+    "latitude": 31.535,
+    "longitude": 74.338,
+    "description": "Open-air festival ground with food stalls, huts and a main stage.",
+    "seatStyle": "festival",
+    "categories": [
+      "Standing",
+      "VIP",
+      "Premium",
+      "General"
+    ],
+    "layout": {
+      "kind": "outdoor",
+      "sections": [
+        {
+          "code": "SZ",
+          "name": "Standing Zone near Stage",
+          "category": "Standing",
+          "shape": "grid",
+          "aisleAfter": 0,
+          "aisleGap": 0,
+          "curve": 0,
+          "rise": 0,
+          "facing": 180,
+          "x": 0,
+          "y": 0.05,
+          "z": -14,
+          "rows": 8,
+          "perRow": 20,
+          "seatSpacing": 1.1,
+          "rowSpacing": 1.2
+        },
+        {
+          "code": "VD",
+          "name": "VIP Deck",
+          "category": "VIP",
+          "shape": "grid",
+          "aisleAfter": 0,
+          "aisleGap": 0,
+          "curve": 0,
+          "rise": 0.15,
+          "facing": 180,
+          "x": 0,
+          "y": 0.9,
+          "z": -22,
+          "rows": 3,
+          "perRow": 8,
+          "seatSpacing": 1.8,
+          "rowSpacing": 2
+        },
+        {
+          "code": "PL",
+          "name": "Premium Seating",
+          "category": "Premium",
+          "shape": "grid",
+          "aisleAfter": 8,
+          "aisleGap": 1.8,
+          "curve": 0.004,
+          "rise": 0.12,
+          "facing": 180,
+          "x": 0,
+          "y": 0.05,
+          "z": -3,
+          "rows": 5,
+          "perRow": 16,
+          "seatSpacing": 1.5,
+          "rowSpacing": 1.6
+        },
+        {
+          "code": "GS",
+          "name": "General Benches",
+          "category": "General",
+          "shape": "grid",
+          "aisleAfter": 10,
+          "aisleGap": 1.8,
+          "curve": 0.004,
+          "rise": 0.1,
+          "facing": 180,
+          "x": 0,
+          "y": 0.05,
+          "z": 6,
+          "rows": 5,
+          "perRow": 20,
+          "seatSpacing": 1.35,
+          "rowSpacing": 1.5
+        }
+      ]
+    }
+  },
+  {
+    "id": "V16",
+    "code": "FJPI",
+    "name": "Fatima Jinnah Park Festival Ground",
+    "type": "festival",
+    "city": "Islamabad",
+    "address": "F-9, Islamabad",
+    "latitude": 33.7003,
+    "longitude": 73.0295,
+    "description": "Large green park hosting cultural melas and music festivals.",
+    "seatStyle": "festival",
+    "categories": [
+      "Standing",
+      "VIP",
+      "Premium",
+      "General"
+    ],
+    "layout": {
+      "kind": "outdoor",
+      "sections": [
+        {
+          "code": "SZ",
+          "name": "Standing Zone near Stage",
+          "category": "Standing",
+          "shape": "grid",
+          "aisleAfter": 0,
+          "aisleGap": 0,
+          "curve": 0,
+          "rise": 0,
+          "facing": 180,
+          "x": 0,
+          "y": 0.05,
+          "z": -14,
+          "rows": 8,
+          "perRow": 20,
+          "seatSpacing": 1.1,
+          "rowSpacing": 1.2
+        },
+        {
+          "code": "VD",
+          "name": "VIP Deck",
+          "category": "VIP",
+          "shape": "grid",
+          "aisleAfter": 0,
+          "aisleGap": 0,
+          "curve": 0,
+          "rise": 0.15,
+          "facing": 180,
+          "x": 0,
+          "y": 0.9,
+          "z": -22,
+          "rows": 3,
+          "perRow": 8,
+          "seatSpacing": 1.8,
+          "rowSpacing": 2
+        },
+        {
+          "code": "PL",
+          "name": "Premium Seating",
+          "category": "Premium",
+          "shape": "grid",
+          "aisleAfter": 8,
+          "aisleGap": 1.8,
+          "curve": 0.004,
+          "rise": 0.12,
+          "facing": 180,
+          "x": 0,
+          "y": 0.05,
+          "z": -3,
+          "rows": 5,
+          "perRow": 16,
+          "seatSpacing": 1.5,
+          "rowSpacing": 1.6
+        },
+        {
+          "code": "GS",
+          "name": "General Benches",
+          "category": "General",
+          "shape": "grid",
+          "aisleAfter": 10,
+          "aisleGap": 1.8,
+          "curve": 0.004,
+          "rise": 0.1,
+          "facing": 180,
+          "x": 0,
+          "y": 0.05,
+          "z": 6,
+          "rows": 5,
+          "perRow": 20,
+          "seatSpacing": 1.35,
+          "rowSpacing": 1.5
+        }
+      ]
+    }
+  }
+]

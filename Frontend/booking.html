@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Select seats - EVENTRA</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/config.js"></script>
+  <script type="importmap">{ "imports": { "three": "./assets/vendor/three/three.module.js", "three/addons/": "./assets/vendor/three/addons/" } }</script>
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <div class="container" id="bookingMessage"></div>
+    <div class="container booking-layout hidden" id="bookingContent">
+      <section>
+        <div style="margin-bottom:1rem">
+          <a class="muted" id="backLink" href="events.html">&larr; Back to event</a>
+          <h1 id="bookingTitle" style="font-size:1.7rem;margin:.3rem 0"></h1>
+          <div class="meta" id="bookingMeta"></div>
+        </div>
+        <div class="viewer-wrap">
+          <div class="viewer-canvas tall" id="viewerCanvas">
+            <div class="viewer-loading" id="viewerLoading"></div>
+            <div class="viewer-hint">Click seats to select - Drag: rotate - Scroll: zoom</div>
+            <div class="seat-tooltip hidden" id="seatTooltip"></div>
+          </div>
+          <div class="viewer-toolbar" id="viewerToolbar"></div>
+          <div class="legend" id="viewerLegend"></div>
+        </div>
+      </section>
+
+      <aside class="side-panel">
+        <!-- step 1: choose seats and enter details -->
+        <div class="panel" id="stepSelect">
+          <h3>1. Your seats</h3>
+          <div id="selectedList" class="selected-list"></div>
+          <div class="totals" id="estimate"></div>
+          <form id="customerForm" style="margin-top:1rem" novalidate>
+            <div class="field"><label for="custName">Full name</label><input id="custName" autocomplete="name" required maxlength="60"></div>
+            <div class="field"><label for="custEmail">Email (used to find your bookings)</label><input id="custEmail" type="email" autocomplete="email" required maxlength="100"></div>
+            <div class="field"><label for="custPhone">Phone (optional)</label><input id="custPhone" type="tel" autocomplete="tel" maxlength="20" placeholder="0300-1234567"></div>
+            <div class="form-error" id="formError" role="alert"></div>
+            <button class="btn primary block" id="reserveBtn" type="submit" disabled>Reserve selected seats</button>
+          </form>
+        </div>
+
+        <!-- step 2: seats are held on the server, user confirms -->
+        <div class="panel hidden" id="stepConfirm">
+          <h3>2. Confirm your booking</h3>
+          <p class="muted" style="font-size:.85rem">Booking <strong id="holdId"></strong>. Your seats are held for:</p>
+          <div class="timer" id="holdTimer">--:--</div>
+          <div id="holdItems" class="selected-list"></div>
+          <div class="totals" id="holdTotals"></div>
+          <p class="muted" style="font-size:.78rem;margin:.8rem 0">Prices above were calculated by the server. No online payment is taken: you pay at the venue counter.</p>
+          <button class="btn primary block" id="confirmBtn" type="button">Confirm booking</button>
+          <button class="btn ghost block" id="releaseBtn" type="button" style="margin-top:.6rem">Release seats</button>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script type="module" src="js/booking.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+# EVENTRA
+Backend/bin/
+Backend/obj/
+Backend/Data/*.tmp
+Backend/Data/*.bak
+*.user
+.vs/
+.DS_Store
+# Next.js preview runtime
+node_modules/
+.next/
+next-env.d.ts
+.env
+*.tsbuildinfo

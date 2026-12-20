@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Event details - EVENTRA</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/config.js"></script>
+  <script type="importmap">{ "imports": { "three": "./assets/vendor/three/three.module.js", "three/addons/": "./assets/vendor/three/addons/" } }</script>
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <div class="container" id="detailMessage"></div>
+    <div id="detailContent" class="hidden">
+      <section class="detail-hero">
+        <div class="bg" id="detailBg"></div>
+        <div class="container">
+          <span class="badge" style="position:static;display:inline-flex" id="detailCategory"></span>
+          <h1 id="detailTitle"></h1>
+          <div class="meta" id="detailMeta" style="font-size:1rem"></div>
+        </div>
+      </section>
+      <div class="container detail-grid">
+        <div>
+          <div class="panel">
+            <h3>About this event</h3>
+            <p id="detailDescription" class="muted"></p>
+          </div>
+          <div class="panel">
+            <h3>Explore the venue in 3D</h3>
+            <p class="muted" style="margin-bottom:1rem">Drag to rotate, scroll to zoom and click any seat to see its details and price. This is the live seat map from the server.</p>
+            <div class="viewer-wrap">
+              <div class="viewer-canvas" id="viewerCanvas">
+                <div class="viewer-loading" id="viewerLoading"></div>
+                <div class="viewer-hint">Drag: rotate - Scroll: zoom - Right-drag: pan</div>
+                <div class="seat-tooltip hidden" id="seatTooltip"></div>
+              </div>
+              <div class="viewer-toolbar" id="viewerToolbar"></div>
+              <div class="legend" id="viewerLegend"></div>
+            </div>
+            <div id="seatInfo" class="muted" style="margin-top:.8rem">Click a seat in the 3D view to see its details.</div>
+          </div>
+          <div class="panel">
+            <h3>Venue location</h3>
+            <div id="mapArea"></div>
+          </div>
+        </div>
+        <aside>
+          <div class="panel" style="position:sticky;top:86px">
+            <h3>Tickets</h3>
+            <div id="priceRows"></div>
+            <div style="margin-top:1rem">
+              <div style="display:flex;justify-content:space-between"><span class="muted">Available seats</span><strong id="availText"></strong></div>
+              <div class="bar"><div id="availBar" style="width:0"></div></div>
+            </div>
+            <a class="btn primary block" id="bookNow" href="#" style="margin-top:1rem">Book now</a>
+            <p class="muted" style="font-size:.8rem;margin-top:.8rem" id="discountNote"></p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script type="module" src="js/event-details.js"></script>
+</body>
+</html>

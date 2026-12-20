@@ -1,0 +1,8 @@
+[
+  {
+    "username": "admin",
+    "salt": "1705f1a379ddb9eb8122dd5772c76327",
+    "passwordHash": "cce741fe5b929fd52d40afa631bf73f6ac510afdd404398ac1d48bf8bc8ce7a7",
+    "iterations": 100000
+  }
+]

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVENTRA - Discover Events. Explore in 3D. Book Your Experience.</title>
+  <meta name="description" content="Discover events across Pakistan, explore venues in 3D and book your exact seat.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/config.js"></script>
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <section class="hero">
+      <div class="hero-bg" style="background-image:url('assets/images/cricket.jpg')"></div>
+      <div class="container hero-inner">
+        <span class="eyebrow">Smart event discovery for Pakistan</span>
+        <h1>Discover Events. Explore in <span>3D.</span> Book Your Experience.</h1>
+        <p class="lead">Walk around the stadium, cinema or concert hall before you buy. Pick your exact seat in a real-time 3D venue and get a digital ticket in seconds.</p>
+        <form class="search-box" id="heroSearch" role="search">
+          <input id="heroQuery" type="search" placeholder="Search events, venues or cities" aria-label="Search events">
+          <select id="heroCity" aria-label="City"><option value="">All cities</option></select>
+          <button class="btn primary" type="submit">Search</button>
+        </form>
+        <div class="hero-stats">
+          <div><strong id="statEvents">-</strong><span>Upcoming events</span></div>
+          <div><strong id="statVenues">-</strong><span>3D venues</span></div>
+          <div><strong>8</strong><span>Pakistani cities</span></div>
+          <div><strong>6</strong><span>Venue categories</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Handpicked</span><h2>Featured events</h2></div><a class="btn ghost" href="events.html">View all events</a></div>
+        <div class="grid cols-3" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Browse by type</span><h2>Event categories</h2></div></div>
+        <div class="grid cols-6" id="categoryGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="venues">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Explore in 3D</span><h2>Popular venues</h2></div></div>
+        <div class="grid cols-3" id="venueGrid"></div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Coming soon</span><h2>Upcoming events</h2></div><a class="btn ghost" href="events.html?sort=date-asc">See the full calendar</a></div>
+        <div class="grid cols-3" id="upcomingGrid"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">How it works</span><h2>From discovery to ticket in four steps</h2></div></div>
+        <div class="steps">
+          <div class="step"><h3>Discover</h3><p class="muted">Search and filter events by city, category, date and price.</p></div>
+          <div class="step"><h3>Explore in 3D</h3><p class="muted">Rotate, zoom and fly around the venue. See your view before you book.</p></div>
+          <div class="step"><h3>Pick your seat</h3><p class="muted">Click individual seats. The server checks availability and holds them for you.</p></div>
+          <div class="step"><h3>Get your ticket</h3><p class="muted">Confirm and receive a digital ticket with a QR code. Print it or save it as PDF.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script type="module" src="js/home.js"></script>
+</body>
+</html>

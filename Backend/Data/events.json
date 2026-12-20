@@ -1,0 +1,327 @@
+[
+  {
+    "id": "EV-001",
+    "title": "Pakistan vs Australia - 1st T20I",
+    "description": "Floodlit T20 International under the lights at the National Bank Cricket Arena. Experience the roar of Karachi from the pavilion or the upper stands.",
+    "category": "Cricket Stadium",
+    "venueId": "V01",
+    "date": "2026-12-29",
+    "time": "19:00",
+    "prices": {
+      "General": 1500,
+      "Premium": 4500,
+      "VIP": 12000
+    },
+    "featured": true,
+    "image": "assets/images/cricket.jpg",
+    "createdAt": "2026-12-01T00:00:00.000Z"
+  },
+  {
+    "id": "EV-002",
+    "title": "PSL Grand Final",
+    "description": "The season finale of the Pakistan Super League at Gaddafi Stadium. Two tiers, premium enclosures and a legendary atmosphere.",
+    "category": "Cricket Stadium",
+    "venueId": "V02",
+    "date": "2027-01-29",
+    "time": "19:30",
+    "prices": {
+      "General": 2500,
+      "Premium": 6500,
+      "VIP": 18000
+    },
+    "featured": true,
+    "image": "assets/images/cricket.jpg",
+    "createdAt": "2026-12-01T00:00:00.000Z"
+  },
+  {
+    "id": "EV-003",
+    "title": "National T20 Cup - Semi Final",
+    "description": "Top domestic sides fight for a place in the final in Rawalpindi.",
+    "category": "Cricket Stadium",
+    "venueId": "V03",
+    "date": "2027-01-06",
+    "time": "15:00",
+    "prices": {
+      "General": 800,
+      "Premium": 2500,
+      "VIP": 6000
+    },
+    "featured": false,
+    "image": "assets/images/cricket.jpg",
+    "createdAt": "2026-12-01T00:00:00.000Z"
+  },
+  {
+    "id": "EV-004",
+    "title": "Test Match Day 1 - Pakistan vs England",
+    "description": "Five days of Test cricket begin in Multan. Bring a hat and enjoy the first morning session.",
+    "category": "Cricket Stadium",
+    "venueId": "V04",
+    "date": "2027-02-18",
+    "time": "09:30",
+    "prices": {
+      "General": 1200,
+      "Premium": 3000,
+      "VIP": 8000
+    },
+    "featured": true,
+    "image": "assets/images/cricket.jpg",
+    "createdAt": "2026-12-01T00:00:00.000Z"
+  },
+  {
+    "id": "EV-005",
+    "title": "Quaid-e-Azam Trophy Final",
+    "description": "The premier first-class final at Iqbal Stadium, Faisalabad.",
+    "category": "Cricket Stadium",
+    "venueId": "V05",
+    "date": "2027-01-14",
+    "time": "10:00",
+    "prices": {
+      "General": 500,
+      "Premium": 1500,
+      "VIP": 4000
+    },
+    "featured": false,
+    "image": "assets/images/cricket.jpg",
+    "createdAt": "2026-12-01T00:00:00.000Z"
+  },
+  {
+    "id": "EV-006",
+    "title": "Islamabad Football Derby",
+    "description": "City rivals meet in a high-energy league match at Jinnah Sports Stadium.",
+    "category": "Football Stadium",
+    "venueId": "V06",
+    "date": "2027-01-01",
+    "time": "18:00",
+    "prices": {
+      "General": 700,
+      "Premium": 2000,
+      "VIP": 5500
+    },
+    "featured": true,
+    "image": "assets/images/football.jpg",
+    "createdAt": "2026-12-01T00:00:00.000Z"
+  },
+  {
+    "id": "EV-007",
+    "title": "SAFF Championship Qualifier",
+    "description": "International qualifier match with Pakistan's national team in Hyderabad.",
+    "category": "Football Stadium",
+    "venueId": "V07",
+    "date": "2027-01-22",
+    "time": "17:30",
+    "prices": {
+      "General": 600,
+      "Premium": 1800,
+      "VIP": 5000
+    },
+    "featured": false,
+    "image": "assets/images/football.jpg",
+    "createdAt": "2026-12-01T00:00:00.000Z"
+  },
+  {
+    "id": "EV-008",
+    "title": "Peshawar Fan Football Cup",
+    "description": "Community cup final with live music and fan zones in Peshawar.",
+    "category": "Football Stadium",
+    "venueId": "V08",
+    "date": "2027-02-06",
+    "time": "16:00",
+    "prices": {
+      "General": 400,
+      "Premium": 1200,
+      "VIP": 3500
+    },
+    "featured": false,
+    "image": "assets/images/football.jpg",
+    "createdAt": "2026-12-01T00:00:00.000Z"
+  },
+  {
+    "id": "EV-009",
+    "title": "Dune: Part Three - Premiere Night",
+    "description": "Premiere screening on a curved screen with recliner seating and Dolby sound.",
+    "category": "Cinema",
+    "venueId": "V09",
+    "date": "2026-12-25",
+    "time": "21:00",
+    "prices": {
+      "General": 1200,
+      "Premium": 1800,
+      "VIP": 2800
+    },
+    "featured": true,
+    "image": "assets/images/cinema.jpg",
+    "createdAt": "2026-12-01T00:00:00.000Z"
+  },
+  {
+    "id": "EV-010",
+    "title": "Pakistan Film Festival - Opening Gala",
+    "description": "Opening night of the festival featuring new Pakistani cinema and filmmaker Q&A.",
+    "category": "Cinema",
+    "venueId": "V10",
+    "date": "2027-01-10",
+    "time": "20:00",
+    "prices": {
+      "General": 1000,
+      "Premium": 1600,
+      "VIP": 2600
+    },
+    "featured": false,
+    "image": "assets/images/cinema.jpg",
+    "createdAt": "2026-12-01T00:00:00.000Z"
+  },
+  {
+    "id": "EV-011",
+    "title": "Coke Studio Live - Lahore",
+    "description": "The Coke Studio sound live: pit, tribune and VIP lounges around a catwalk stage.",
+    "category": "Concert Venue",
+    "venueId": "V11",
+    "date": "2027-01-19",
+    "time": "20:00",
+    "prices": {
+      "Standing": 3500,
+      "Premium": 8000,
+      "VIP": 20000
+    },
+    "featured": true,
+    "image": "assets/images/concert.jpg",
+    "createdAt": "2026-12-01T00:00:00.000Z"
+  },
+  {
+    "id": "EV-012",
+    "title": "Atif Aslam Live in Concert",
+    "description": "A full-production evening of hits with LED walls, truss lighting and a long catwalk.",
+    "category": "Concert Venue",
+    "venueId": "V12",
+    "date": "2027-02-13",
+    "time": "20:30",
+    "prices": {
+      "Standing": 4000,
+      "Premium": 9000,
+      "VIP": 22000
+    },
+    "featured": true,
+    "image": "assets/images/concert.jpg",
+    "createdAt": "2026-12-01T00:00:00.000Z"
+  },
+  {
+    "id": "EV-013",
+    "title": "Sufi Night - Qawwali Evening",
+    "description": "A soulful qawwali evening with a legendary ensemble.",
+    "category": "Concert Venue",
+    "venueId": "V12",
+    "date": "2027-01-03",
+    "time": "21:00",
+    "prices": {
+      "Standing": 2000,
+      "Premium": 5000,
+      "VIP": 12000
+    },
+    "featured": false,
+    "image": "assets/images/concert.jpg",
+    "createdAt": "2026-12-01T00:00:00.000Z"
+  },
+  {
+    "id": "EV-014",
+    "title": "Pakistan AI & Software Summit",
+    "description": "Keynotes and workshops on AI, cloud and software engineering careers.",
+    "category": "Seminar Auditorium",
+    "venueId": "V13",
+    "date": "2027-01-08",
+    "time": "09:00",
+    "prices": {
+      "General": 1000,
+      "Premium": 2500,
+      "VIP": 5000
+    },
+    "featured": true,
+    "image": "assets/images/seminar.jpg",
+    "createdAt": "2026-12-01T00:00:00.000Z"
+  },
+  {
+    "id": "EV-015",
+    "title": "Startup Pakistan Pitch Day",
+    "description": "Founders pitch to investors in front of a live audience.",
+    "category": "Seminar Auditorium",
+    "venueId": "V14",
+    "date": "2027-01-15",
+    "time": "10:00",
+    "prices": {
+      "General": 500,
+      "Premium": 1200,
+      "VIP": 3000
+    },
+    "featured": false,
+    "image": "assets/images/seminar.jpg",
+    "createdAt": "2026-12-01T00:00:00.000Z"
+  },
+  {
+    "id": "EV-016",
+    "title": "Women in Tech Conference 2027",
+    "description": "A full-day conference celebrating women in technology across Pakistan.",
+    "category": "Seminar Auditorium",
+    "venueId": "V13",
+    "date": "2027-02-28",
+    "time": "09:30",
+    "prices": {
+      "General": 800,
+      "Premium": 2000,
+      "VIP": 4500
+    },
+    "featured": false,
+    "image": "assets/images/seminar.jpg",
+    "createdAt": "2026-12-01T00:00:00.000Z"
+  },
+  {
+    "id": "EV-017",
+    "title": "Lahore Food & Music Festival",
+    "description": "Dozens of food stalls, huts, live bands and a main stage at Race Course Park.",
+    "category": "Festival Ground",
+    "venueId": "V15",
+    "date": "2026-12-31",
+    "time": "16:00",
+    "prices": {
+      "Standing": 800,
+      "General": 1500,
+      "Premium": 3000,
+      "VIP": 7000
+    },
+    "featured": true,
+    "image": "assets/images/festival.jpg",
+    "createdAt": "2026-12-01T00:00:00.000Z"
+  },
+  {
+    "id": "EV-018",
+    "title": "Islamabad Spring Cultural Mela",
+    "description": "Folk music, crafts, food stalls and family entertainment in Fatima Jinnah Park.",
+    "category": "Festival Ground",
+    "venueId": "V16",
+    "date": "2027-03-20",
+    "time": "15:00",
+    "prices": {
+      "Standing": 600,
+      "General": 1200,
+      "Premium": 2500,
+      "VIP": 6000
+    },
+    "featured": false,
+    "image": "assets/images/festival.jpg",
+    "createdAt": "2026-12-01T00:00:00.000Z"
+  },
+  {
+    "id": "EV-019",
+    "title": "Pakistan Day Cricket Gala (Completed)",
+    "description": "A past exhibition match, kept in the data to show how completed events are handled.",
+    "category": "Cricket Stadium",
+    "venueId": "V01",
+    "date": "2026-11-20",
+    "time": "18:00",
+    "prices": {
+      "General": 1000,
+      "Premium": 3000,
+      "VIP": 8000
+    },
+    "featured": false,
+    "image": "assets/images/cricket.jpg",
+    "createdAt": "2026-12-01T00:00:00.000Z"
+  }
+]

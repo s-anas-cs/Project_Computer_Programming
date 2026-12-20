@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digital Ticket - EVENTRA</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/config.js"></script>
+  <script src="assets/vendor/qrcode/qrcode.js"></script>
+  <script src="assets/vendor/jspdf/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="container">
+    <div id="ticketMessage"></div>
+    <div id="ticketArea" class="hidden">
+      <div class="ticket-stage"><canvas id="ticketCanvas" class="ticket-canvas" width="1200" height="520" aria-label="Digital ticket"></canvas></div>
+      <div class="ticket-actions">
+        <button class="btn primary" id="btnPrint">Print ticket</button>
+        <button class="btn" id="btnPdf">Download PDF</button>
+        <button class="btn" id="btnPng">Download PNG</button>
+        <button class="btn ghost" id="btnVerify">Verify with server</button>
+        <a class="btn ghost" href="my-bookings.html">My bookings</a>
+      </div>
+      <div class="panel verify-box hidden" id="verifyBox"></div>
+      <p class="muted" style="text-align:center;max-width:70ch;margin:0 auto 3rem;font-size:.85rem">The QR code contains the address of the EVENTRA verification endpoint for this booking. It is only valid while the backend is reachable. No online payment is collected: pay at the venue counter.</p>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script type="module" src="js/ticket.js"></script>
+</body>
+</html>
